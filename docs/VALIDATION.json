@@ -70,5 +70,10 @@
   "bootstrap_repeated": false,
   "github_publication": "blocked: integration returned 403",
   "zenodo_doi": null,
-  "license": "author choice pending"
+  "license": "MIT (original source code and associated documentation), selected by author 2026-12-08",
+  "licensing_update": {
+    "date": "2026-12-08",
+    "engine_or_results_changed": false,
+    "experiments_executed": false
+  }
 }

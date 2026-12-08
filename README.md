@@ -4,7 +4,7 @@ Reproducibility package for **GeoSig: Training-Free Class Shortlisting and Geome
 
 GeoSig ranks candidate classes from an isolated open contour and produces geometric hypotheses. The archived evaluations cover MPEG-7 CE-Shape-1 and Swedish Leaves. Class retrieval uses different gallery and query images; the localization audits supply the originating silhouette as the sole reference. These are different tasks.
 
-This is a **release candidate**, assembled on 7 December 2026. A paper acceptance, published DOI, or final software release is not implied. License selection and Zenodo registration remain pending.
+This is a **release candidate**, assembled on 7 December 2026. A paper acceptance, published DOI, or final software release is not implied. The original GeoSig code and associated documentation are licensed under MIT (see LICENSE and RIGHTS.md). Zenodo registration remains pending.
 
 ## Start with saved results
 

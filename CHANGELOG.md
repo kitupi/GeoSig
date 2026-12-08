@@ -1,5 +1,11 @@
 # Package change log
 
+## MIT licensing update — 2026-12-08
+
+- Author selected MIT for original GeoSig code and associated documentation. Added LICENSE; updated RIGHTS.md, README.md, CITATION.cff, release instructions and validation metadata.
+- Refreshed SHA256SUMS.json. No engine, runner, numerical result or figure changed; no experiments executed.
+- Historical entries below describe the state at the time they were written. Package remains 1.0.0-rc1 pending final release and Zenodo DOI.
+
 ## 1.0.0-rc1 — 2026-12-07
 
 - Assembled frozen MPEG-7 code from the original GeoSig40B, GeoSig42 and GeoSig44 archives, with saved results and historical auxiliary inputs.

@@ -25,4 +25,4 @@ git push origin main
 
 El primer comando debe mostrar `https://github.com/kitupi/GeoSig.git`. La verificación debe terminar sin fallos. No hace falta instalar dependencias para `verify_package.py`: usa únicamente Python estándar. No ejecuta ensayos.
 
-El paquete aún deja pendiente tu elección de licencia. Antes de crear la release definitiva y el DOI, debemos incorporar esa licencia y volver a generar las huellas. Puedes subir esta versión candidata, pero no la presentes todavía como la versión final archivada en Zenodo.
+La licencia MIT ya está incorporada en la actualización del 8 de diciembre de 2026. Antes de crear la release definitiva y el DOI, verifica las huellas y vincula el repositorio con Zenodo. La versión sigue siendo candidata hasta completar esos pasos.

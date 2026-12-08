@@ -1,6 +1,6 @@
 # Final release and DOI
 
-1. Finish the author's license choice; update `RIGHTS.md`, add the chosen license and refresh package checksums.
+1. MIT was selected on 8 December 2026. LICENSE, RIGHTS.md and citation metadata now record it; verify the refreshed checksums before publishing.
 2. Push this curated package to `https://github.com/kitupi/GeoSig`, keeping the development repository separate.
 3. The account owner logs in to Zenodo, authorizes GitHub and enables **kitupi/GeoSig** under the GitHub integration settings.
 4. Only after that connection is enabled, publish a GitHub release with a fixed tag (for example `v1.0.0`). The release candidate is not that final release.
