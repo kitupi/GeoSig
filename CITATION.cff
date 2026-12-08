@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and its associated paper when available. DOI pending."
+type: software
+title: "GeoSig: reproducibility package for partial silhouette contour matching"
+authors:
+  - family-names: Abraham
+    given-names: José Amado
+    affiliation: "Independent Researcher, Argentina"
+repository-code: "https://github.com/kitupi/GeoSig"
+url: "https://github.com/kitupi/GeoSig"
+version: "1.0.0-rc1"
+keywords:
+  - partial shape matching
+  - class shortlisting
+  - silhouette contours
+  - reproducibility

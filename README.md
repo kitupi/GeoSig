@@ -1,2 +1,54 @@
 # GeoSig
-Training-free class shortlisting and geometric hypotheses from partial silhouette contours. Research code, evaluation protocols, and reproducibility materials for GeoSig.
+
+Reproducibility package for **GeoSig: Training-Free Class Shortlisting and Geometric Hypotheses from Partial Silhouette Contours**, José Amado Abraham (Independent Researcher, Argentina).
+
+GeoSig ranks candidate classes from an isolated open contour and produces geometric hypotheses. The archived evaluations cover MPEG-7 CE-Shape-1 and Swedish Leaves. Class retrieval uses different gallery and query images; the localization audits supply the originating silhouette as the sole reference. These are different tasks.
+
+This is a **release candidate**, assembled on 7 December 2026. A paper acceptance, published DOI, or final software release is not implied. License selection and Zenodo registration remain pending.
+
+## Start with saved results
+
+No silhouette dataset is needed to inspect the CSV results or rebuild the Swedish Leaves tables and figures. No matcher is executed by these commands:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-analysis.txt
+.\.venv\Scripts\python.exe scripts/verify_package.py
+.\.venv\Scripts\python.exe scripts/build_swedish_leaves.py
+.\.venv\Scripts\python.exe scripts/build_swedish_leaves_extensions.py
+.\.venv\Scripts\python.exe scripts/build_graphical_abstract.py
+```
+
+On Linux/macOS use `python3` and `.venv/bin/python`. The scripts write generated outputs under `manuscript/` and `results/`; run them in a disposable working copy when preserving the exact packaged checksums matters. Verify the package **before** regenerating outputs.
+
+Optional statistical reanalysis of saved scores (10,000 bootstrap samples; no matching):
+
+```powershell
+.\.venv\Scripts\python.exe scripts/audit_saved_rankings.py
+```
+
+Source-image clustering respects repeated fragment/scale conditions. The intervals are conditional on the fixed gallery and exploratory, not tests of equivalence.
+
+## Contents
+
+| Location | Purpose |
+| --- | --- |
+| `experiments/mpeg7/` | Frozen historical code and required archived localization inputs |
+| `archives/mpeg7/` | Saved classification, scale and localization results |
+| `experiments/GeoSig-SwedishLeaves-*/` | Frozen runners, engines, baseline manifests and saved results |
+| `scripts/` | Figure/table generation, saved-result statistics and package integrity check |
+| `results/` | Derived summaries and provenance |
+| `manuscript/figures/`, `manuscript/tables/` | Publication assets, not the manuscript draft |
+| `docs/REPRODUCIBILITY.md` | Protocols, commands and dataset handling |
+| `docs/ARTIFACT_MAP.md` | Mapping of evidence to outputs |
+| `SHA256SUMS.json` | Checksums of all other package files |
+
+Internal experiment numbers identify the historical files used to obtain the evidence; they are not competing public GeoSig products. Historical Spanish instructions and recorded machine paths are preserved for traceability. Use explicit `--data` and new `--out` paths on your computer.
+
+`scripts/build_real_examples.py` is an **optional historical replay** that executes a matcher query and needs the original MPEG-7 dataset. It is not part of the saved-results-only workflow above. The resulting TikZ coordinates are already included.
+
+## Data, rights and citation
+
+Original silhouette image archives and third-party papers are not included. Archived numerical measurements and derived geometry are provided for auditing the reported results; their inclusion does not relicense the source datasets. See `docs/DATASETS.md` and `RIGHTS.md`.
+
+Citation metadata is in `CITATION.cff`. No DOI has been issued for this release candidate. Contact: jaa@fi.unju.edu.ar.

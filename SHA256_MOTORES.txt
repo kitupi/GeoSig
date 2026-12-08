@@ -1,0 +1,7 @@
+# SHA-256 de archivos matematicos (historicos y corregidos identicos)
+
+a7f2fb87be6f7b550005027bac5e5d973138df0114acc4055ace8379a362bb36  geosig34b.py
+cce2d1fa2d28f828c12622b9aff6863755619097bcb905609e567d1fd9810a29  geosig35.py
+97b2f3e168b3ffa7cd472a90cfa3c467a638f8a912cf7a4a89366b8b730ae0a2  geosig37.py
+c00f5c49353a860027ef60f4232229eb57b3530340d360e5386c43a5d2fe9af9  geosig37_audit_engine.py
+5e36c669785af3d4728ffe148f41cf79ce1b90125fa07ae942173f9df5632a6c  geosig37d.py

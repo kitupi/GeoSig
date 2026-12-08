@@ -1,0 +1,26 @@
+{
+  "version": "GeoSig37-D / 2026-10-26",
+  "args": {
+    "data": "C:\\Users\\Jose\\Documents\\ComputerVision\\mpeg7.zip",
+    "out": "GeoSig40B_clasificacion",
+    "selftest": false,
+    "seed": 20261019,
+    "starts": 1,
+    "test_scales": "0.5,1,2",
+    "step": 3.0,
+    "sg": 11,
+    "margin": 4,
+    "min_samples": 12,
+    "threshold": 0.004035600939148953,
+    "report_every": 50,
+    "max_test_images": 0,
+    "max_queries": 0
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "motor_base": "GeoSig35 sin modificar",
+  "motor_prueba": "Matcher37Audit(mode=pure), sin confirmacion y sin guarda de empate",
+  "nota": "Procrustes global en ambos motores, para analizar rankings. Tiempo selectivo estimado suma FFT + Procrustes solo si el gate esta ON. No es benchmark de pipeline productivo independiente.",
+  "comparacion": "pares sobre las mismas consultas; variantes por imagen correlacionadas"
+}

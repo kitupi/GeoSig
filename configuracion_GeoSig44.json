@@ -1,0 +1,73 @@
+{
+  "version": "44.0.0",
+  "experimento": "GeoSig44",
+  "parametros": {
+    "data": "C:\\Users\\Jose\\Documents\\ComputerVision\\mpeg7.zip",
+    "input": "C:\\Users\\Jose\\Documents\\ComputerVision\\ADN\\nubes\\GeoSig44_codigo\\datos\\hipotesis_localizacion_GeoSig39_corregido.csv",
+    "out": "GeoSig44_completo",
+    "seed": 20261019,
+    "step": 3.0,
+    "sg": 11,
+    "margin": 4,
+    "min_samples": 12,
+    "bootstrap": 1000,
+    "figures": 12,
+    "max_images": 0,
+    "report_every": 300,
+    "max_error_reconstruccion": 1e-09
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "sistema": "Windows-10-10.0.19045-SP0",
+  "numpy": "2.5.3",
+  "es_piloto": false,
+  "n_filas": 3780,
+  "n_validos": 3779,
+  "metricas_espaciales": "Chamfer simetrica media, maximo percentil 95 direccional, Hausdorff y cobertura mutua",
+  "umbral_exploratorio": 0.02,
+  "criterio_estricto": "p95 <= 2% diagonal Y error inicio <= 2% perimetro Y sentido hacia adelante",
+  "protocolo": "oraculo: misma silueta que genero el fragmento; NO es reconocimiento entre ejemplares diferentes",
+  "calibracion": "3 siluetas de test por clase para calibracion, otras 3 para evaluacion. Variantes de la misma silueta juntas.",
+  "baseline41_sha256": "083ef338399189587f3436b165647c83ae88eadab562c793c27f91764d658fb3",
+  "baseline43_sha256": "6535e2b389b903ce7502960725f1d749f1fc312cc1e3abd17cb5047023e71eea",
+  "verdad43_sha256": "00f03a973a030171ef38b274fdb9e0be1b60010a0c20378aa8284c8f56c23882",
+  "codigo_sha256": {
+    "geosig33_registrar_puntajes.py": "dda1a00690d5848b4e6f2beba7c723dda0fb31d5c24076d49e01c18e0d2f55d1",
+    "geosig34b.py": "a7f2fb87be6f7b550005027bac5e5d973138df0114acc4055ace8379a362bb36",
+    "geosig44_extremos_completos.py": "d9a2cab0006b718a4f89b22d38918ad1e07d8d1457be146b0a9528e137750e3a"
+  },
+  "dependencias": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "Pillow": "12.3.0",
+    "matplotlib": "3.11.2"
+  },
+  "datos_sha256": "6a3d81a8e06dee6ecc932c5a291a5bd9c64a403fbd28fde53ac40fdd99fc20eb",
+  "datos_fuente": "C:\\Users\\Jose\\Documents\\ComputerVision\\ADN\\nubes\\GeoSig44_codigo\\datos\\hipotesis_localizacion_GeoSig39_corregido.csv",
+  "dataset_sha256": "47c47c76448760f6775e89c0f24f29da8fc8533d37a7123e425f97837b6cc116",
+  "escala": "Hipotesis GeoSig39 corregido; extension determinista de extremos usando solo consulta y escala estimada",
+  "ilustraciones": [
+    "01_device8-19_f20_x1.png",
+    "02_cellular_phone-9_f20_x1.png",
+    "03_cellular_phone-14_f20_x1.png",
+    "04_guitar-13_f35_x0.5.png",
+    "05_device3-15_f55_x0.5.png",
+    "06_turtle-5_f20_x0.5.png",
+    "07_device3-3_f20_x0.5.png",
+    "08_device4-18_f20_x1.png",
+    "09_device3-5_f20_x0.5.png",
+    "10_lmfish-5_f35_x0.5.png",
+    "11_fork-16_f35_x0.5.png",
+    "12_elephant-2_f35_x0.5.png"
+  ],
+  "tiempo_s": 63.324,
+  "advertencias": [
+    "El umbral de 2% sigue siendo exploratorio: NO pre-registrado antes de GeoSig38.",
+    "Las metricas comparan tramos sin reescalado ni rotacion posterior; reconstruccion del oraculo con fase conocida.",
+    "Inicio medido respecto del extremo inicial original; diagonal del bounding box del contorno, no del lienzo GIF.",
+    "Top2_oraculo es retrospectivo: requiere verdad y no es una politica desplegable.",
+    "AUC y umbrales de confianza evaluados en imagenes separadas, pero mismas clases; no prueba externa.",
+    "Verdad fija y muestreo de GeoSig43. Prediccion extendida con lag-margin y m+2*margin sobre la referencia orientada. Se registra si excede una vuelta.",
+    "Si las dos hipotesis tienen el mismo tramo con diferente sentido, Chamfer puede aceptarlo, mientras el criterio estricto no.",
+    "Resultados 9 veces correlacionados por silueta."
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "n_casos": 11340,
+  "n_imagenes": 420,
+  "piloto": false,
+  "validos_oraculo": 11308,
+  "n_clasificacion": 11340,
+  "mediana_error_escala_relativo": 0.050000000000000044,
+  "exacto_escala_solo_si_en_banco": 3611,
+  "recall35_selectivo": 91.24339,
+  "recall35_fft": 88.80071,
+  "por_condicion": [
+    {
+      "factor": 0.3,
+      "fraccion": 0.2,
+      "casos_oraculo_validos": 390,
+      "mediana_error_escala_relativo": 0.7,
+      "media_error_escala_relativo": 0.6659615384615385,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 71.66667,
+      "recall35_fft": 65.95238
+    },
+    {
+      "factor": 0.3,
+      "fraccion": 0.35,
+      "casos_oraculo_validos": 419,
+      "mediana_error_escala_relativo": 0.8125,
+      "media_error_escala_relativo": 0.7241646778042959,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 70.47619,
+      "recall35_fft": 64.04762
+    },
+    {
+      "factor": 0.3,
+      "fraccion": 0.55,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.8125,
+      "media_error_escala_relativo": 0.7477678571428571,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 65.47619,
+      "recall35_fft": 58.57143
+    },
+    {
+      "factor": 0.5,
+      "fraccion": 0.2,
+      "casos_oraculo_validos": 419,
+      "mediana_error_escala_relativo": 0.0,
+      "media_error_escala_relativo": 0.09636038186157518,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 89.7619,
+      "recall35_fft": 80.47619
+    },
+    {
+      "factor": 0.5,
+      "fraccion": 0.35,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0,
+      "media_error_escala_relativo": 0.06413690476190476,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 91.19048,
+      "recall35_fft": 85.71429
+    },
+    {
+      "factor": 0.5,
+      "fraccion": 0.55,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0,
+      "media_error_escala_relativo": 0.03214285714285714,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 94.28571,
+      "recall35_fft": 89.52381
+    },
+    {
+      "factor": 0.7,
+      "fraccion": 0.2,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.050000000000000044,
+      "media_error_escala_relativo": 0.08270833333333336,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 91.66667,
+      "recall35_fft": 83.57143
+    },
+    {
+      "factor": 0.7,
+      "fraccion": 0.35,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.050000000000000044,
+      "media_error_escala_relativo": 0.06401785714285718,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 95.0,
+      "recall35_fft": 91.90476
+    },
+    {
+      "factor": 0.7,
+      "fraccion": 0.55,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.050000000000000044,
+      "media_error_escala_relativo": 0.058333333333333376,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 97.14286,
+      "recall35_fft": 95.71429
+    },
+    {
+      "factor": 0.85,
+      "fraccion": 0.2,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0625,
+      "media_error_escala_relativo": 0.09025297619047619,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 91.66667,
+      "recall35_fft": 89.04762
+    },
+    {
+      "factor": 0.85,
+      "fraccion": 0.35,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0625,
+      "media_error_escala_relativo": 0.0750297619047619,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 96.19048,
+      "recall35_fft": 93.57143
+    },
+    {
+      "factor": 0.85,
+      "fraccion": 0.55,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0625,
+      "media_error_escala_relativo": 0.07157738095238095,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 98.33333,
+      "recall35_fft": 96.42857
+    },
+    {
+      "factor": 1.0,
+      "fraccion": 0.2,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0,
+      "media_error_escala_relativo": 0.025297619047619048,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 95.2381,
+      "recall35_fft": 92.14286
+    },
+    {
+      "factor": 1.0,
+      "fraccion": 0.35,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0,
+      "media_error_escala_relativo": 0.00505952380952381,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 97.38095,
+      "recall35_fft": 95.2381
+    },
+    {
+      "factor": 1.0,
+      "fraccion": 0.55,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0,
+      "media_error_escala_relativo": 0.003869047619047619,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 99.04762,
+      "recall35_fft": 98.80952
+    },
+    {
+      "factor": 1.3,
+      "fraccion": 0.2,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.02499999999999991,
+      "media_error_escala_relativo": 0.056904761904761854,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 94.04762,
+      "recall35_fft": 93.80952
+    },
+    {
+      "factor": 1.3,
+      "fraccion": 0.35,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.02499999999999991,
+      "media_error_escala_relativo": 0.040922619047618985,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 98.33333,
+      "recall35_fft": 96.90476
+    },
+    {
+      "factor": 1.3,
+      "fraccion": 0.55,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.02499999999999991,
+      "media_error_escala_relativo": 0.03479166666666659,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 99.04762,
+      "recall35_fft": 99.52381
+    },
+    {
+      "factor": 1.7,
+      "fraccion": 0.2,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0625,
+      "media_error_escala_relativo": 0.06508928571428571,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 96.19048,
+      "recall35_fft": 95.71429
+    },
+    {
+      "factor": 1.7,
+      "fraccion": 0.35,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0625,
+      "media_error_escala_relativo": 0.06416666666666666,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 98.33333,
+      "recall35_fft": 98.09524
+    },
+    {
+      "factor": 1.7,
+      "fraccion": 0.55,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0625,
+      "media_error_escala_relativo": 0.06395833333333333,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 99.52381,
+      "recall35_fft": 99.52381
+    },
+    {
+      "factor": 2.0,
+      "fraccion": 0.2,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0,
+      "media_error_escala_relativo": 0.0017857142857142857,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 95.95238,
+      "recall35_fft": 96.19048
+    },
+    {
+      "factor": 2.0,
+      "fraccion": 0.35,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0,
+      "media_error_escala_relativo": 0.0,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 98.57143,
+      "recall35_fft": 98.09524
+    },
+    {
+      "factor": 2.0,
+      "fraccion": 0.55,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.0,
+      "media_error_escala_relativo": 0.0,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 99.04762,
+      "recall35_fft": 98.57143
+    },
+    {
+      "factor": 3.0,
+      "fraccion": 0.2,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.5,
+      "media_error_escala_relativo": 0.5705357142857143,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 80.71429,
+      "recall35_fft": 81.66667
+    },
+    {
+      "factor": 3.0,
+      "fraccion": 0.35,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.5,
+      "media_error_escala_relativo": 0.5553571428571429,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 82.38095,
+      "recall35_fft": 81.66667
+    },
+    {
+      "factor": 3.0,
+      "fraccion": 0.55,
+      "casos_oraculo_validos": 420,
+      "mediana_error_escala_relativo": 0.5,
+      "media_error_escala_relativo": 0.5241071428571429,
+      "casos_clasificacion": 420,
+      "recall35_selectivo": 76.90476,
+      "recall35_fft": 77.14286
+    }
+  ]
+}

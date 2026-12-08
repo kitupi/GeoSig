@@ -1,0 +1,52 @@
+{
+  "experimento": "GeoSig42: sensibilidad de escala",
+  "protocolo": "GeoSig40B corregido",
+  "configuracion_busqueda": [
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0
+  ],
+  "origen_codigo": "GeoSig40B_codigo.zip / motor_corregido, archivos matematicos copiados sin cambios",
+  "advertencia": "ORACULO para escala; REF DISJUNTAS para class-shortlisting. Son protocolos diferentes.",
+  "parametros": {
+    "data": "C:\\Users\\Jose\\Documents\\ComputerVision\\mpeg7.zip",
+    "out": "GeoSig42_completo",
+    "mode": "both",
+    "max_images": 0,
+    "max_queries": 0,
+    "test_scales": "0.3,0.5,0.7,0.85,1,1.3,1.7,2,3",
+    "fractions": "0.2,0.35,0.55",
+    "seed": 20261019,
+    "step": 3.0,
+    "sg": 11,
+    "margin": 4,
+    "min_samples": 12,
+    "threshold": 0.004035600939148953,
+    "report_every": 50,
+    "sin_figuras": false
+  },
+  "dataset_sha256": "47c47c76448760f6775e89c0f24f29da8fc8533d37a7123e425f97837b6cc116",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.3",
+  "sistema": "Windows-10-10.0.19045-SP0",
+  "imagenes_evaluadas": 420,
+  "muestras": 11340,
+  "es_piloto": false,
+  "tiempo_total_s": 7567.110031699998,
+  "observaciones": [
+    "El factor aplicado es escala de generacion; la hipotesis del matcher compensa con su inverso.",
+    "Error relativo de escala es |hipotesis/(1/factor_aplicado)-1|.",
+    "No se modifica ni amplia el banco fijo de nueve escalas.",
+    "El umbral de Procrustes proviene de ensayos anteriores; NO es calibracion en holdout independiente.",
+    "Las fracciones y escalas de la misma imagen son observaciones correlacionadas.",
+    "Escala con referencia-oraculo NO significa escala correcta en galeria con otros ejemplares.",
+    "Resultados del piloto NO representan poblacion completa MPEG-7.",
+    "No se afirma invariancia a escala arbitraria ni exactitud fuera del intervalo."
+  ]
+}
