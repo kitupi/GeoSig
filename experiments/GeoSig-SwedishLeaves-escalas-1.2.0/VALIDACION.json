@@ -1,0 +1,14 @@
+{
+  "version": "1.2.0",
+  "fecha": "2026-11-20",
+  "sintaxis": "AST OK",
+  "motor_hashes": "identicos al protocolo histórico",
+  "referencias": 210,
+  "consultas": 915,
+  "baseline_filas": 5490,
+  "condiciones_previstas": 8235,
+  "filas_previstas": 16470,
+  "puntuaciones_previstas": 247050,
+  "ejecucion_motor": false,
+  "ensayos_internos": false
+}

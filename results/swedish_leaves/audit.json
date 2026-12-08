@@ -1,0 +1,23 @@
+{
+  "script_version": "1.0.0",
+  "input_sha256": {
+    "auditoria_entradas.csv": "c60b3730fa7457fa492172c3bbf0cf033518cf7622dc81f50194b791a70044dd",
+    "consultas.jsonl": "9ad2098b25ba3a862dd76e0b871822a08c6c769b56ce2e692744c3c09ee2ced1",
+    "errores_entrada.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "estado.json": "36f3f541bd49c42b1b564aecd65de473a3a1b1ae873f619a9f868d1aed1c8f37",
+    "inventario.json": "95b8fc0f311439b64d950634a7d7ecfa54d339a920a34f6148fb7efb6e66ac68",
+    "protocolo.json": "6184b15028a5c7ca94eae7d619560912f6b0f271afaa720c405649e9e4cb3147",
+    "puntajes_clases.csv": "abeb1418a830d4e3c8179a52a6c746a774bbddf9740521b2062e73e5f3931d96",
+    "ranking.csv": "fbc7669d69d6583d43b762d998703cf4d7d53f85ab508b149b3d2fc209d1faa0",
+    "reproduccion_piloto.json": "a5e6c3fc173dbbff689d1d35aa007c66aec26e74ab5cec62db32458ab26d5f93",
+    "resumen.csv": "73e5640985e32d02016e2464560c236b67f6460d36fdee8effe94021df99457c",
+    "resumen_por_clase.csv": "a1ef13ec6f8dfaf6ea3ab2fa1cfc3a15bfb2ce0f18c5a37345f33f28ffee6836"
+  },
+  "rank_rows_checked": 5490,
+  "score_rows_checked": 82350,
+  "query_images": 915,
+  "references": 210,
+  "source_gallery_overlap": 0,
+  "existing_summary_matches": true,
+  "engine_executed": false
+}

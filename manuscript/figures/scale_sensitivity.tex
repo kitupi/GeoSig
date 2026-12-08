@@ -1,0 +1,25 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+width=.91\textwidth,height=6.9cm,
+ymin=55,ymax=101,
+ylabel={Recall@35 (\%)},
+xlabel={Scale factor applied to query fragment},
+symbolic x coords={0.3,0.5,0.7,0.85,1,1.3,1.7,2,3},
+xtick=data,
+xticklabel style={font=\footnotesize},
+ytick={60,70,80,90,100},
+legend style={at={(.5,1.035)},anchor=south,legend columns=3,font=\footnotesize,draw=none},
+ymajorgrids,grid style={gray!20},
+line width=1pt,mark size=2.3pt
+]
+\addplot+[mark=square*,thick] coordinates {(0.3,71.667) (0.5,89.762) (0.7,91.667) (0.85,91.667) (1,95.238) (1.3,94.048) (1.7,96.190) (2,95.952) (3,80.714)};
+\addplot+[mark=triangle*,thick,dashed] coordinates {(0.3,70.476) (0.5,91.190) (0.7,95.000) (0.85,96.190) (1,97.381) (1.3,98.333) (1.7,98.333) (2,98.571) (3,82.381)};
+\addplot+[mark=*,thick,densely dotted] coordinates {(0.3,65.476) (0.5,94.286) (0.7,97.143) (0.85,98.333) (1,99.048) (1.3,99.048) (1.7,99.524) (2,99.048) (3,76.905)};
+\legend{20\% contour,35\% contour,55\% contour}
+\end{axis}
+\end{tikzpicture}
+\caption{Scale-sensitivity extension [GeoSig42], based on corrected MPEG-7 silhouettes. Each point represents 420 class-shortlisting queries against distinct gallery exemplars, with an unchanged nine-hypothesis scale bank. Factors 0.7, 0.85, 1.3, and 1.7 were not used in the earlier three-factor protocol. For factors 0.3 and 3, the inverse compensation lies outside the tested hypothesis bank, and retrieval deteriorates. All measurements from the same source image are correlated.}
+\label{fig:scale_sensitivity}
+\end{figure}

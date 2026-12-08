@@ -1,0 +1,18 @@
+{
+  "source": "manuscript/figures/real_localization_paths.tex",
+  "source_sha256": "5bf5fb67d7fa39f1f0bc19d41277f31769c882e0e52653e172e01ad5f33180dd",
+  "geometry": "First archived scope: Bone-18.gif, fraction 0.35, applied scale 1; display-normalized coordinates",
+  "grid": "Schematic fixed class budget, not per-class scores or the example ranking",
+  "class_retention": {
+    "success": 3614,
+    "conditions": 3780,
+    "protocol": "Disjoint-gallery MPEG-7, all three fractions and scales"
+  },
+  "spatial_acceptance": {
+    "success": 3410,
+    "valid": 3779,
+    "protocol": "Same-origin MPEG-7 oracle audit, complete support, normalized p95 <= 0.02"
+  },
+  "note": "Counts are recorded manuscript results. No experiment or matcher executed.",
+  "ai_assistance": "ChatGPT/Codex assisted code and layout; geometry derived from archived coordinates, not synthesized."
+}

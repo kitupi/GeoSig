@@ -1,0 +1,19 @@
+{
+  "01_instalar.bat": "91f35fc3d2aa3e781d3b611e14c33f23effd0f5bdbbf09080d71e39cd222166d",
+  "02_ejecutar.bat": "bc228e2185d8f12eeea338b3658e8f0a36f1a2ce46c758bedb027602f5073e8a",
+  "CAMBIOS.md": "633080e1f725ab3a0f0e80e1df48111bd59265e0db056310d4d08cfaf2c475d8",
+  "LEEME.md": "a3151913cd05a0bcda8de9f7fee8f19068a7922c8284822cf48d8aeb1c62bc1d",
+  "PROTOCOLO.md": "d41f18881508413b49fc4f861fd54f364b0db8efc612a97d5d7d941f25f85aa9",
+  "VALIDACION.json": "b44ded551f5dbb0546f461cb87e7fde5afe53d66b154dcea97ed1343d92682c0",
+  "baseline/auditoria_entradas.csv": "433eb06747ccc5bdc32a3857f096384f1eae67a4c7a3dd855bcfae19dea5b1a0",
+  "baseline/protocolo.json": "6e47609e17143763a5d1996e4077ee3ce5d08abe8a15946a8e66ceb69c1dea71",
+  "baseline/protocolo_piloto.json": "e8a68333bf5e2c33fa1345a32632516d696cdad8142a17687fb568710c830284",
+  "baseline/ranking.csv": "8ce85cc86d52d6c2dcd24217b020143f614db900d9fffac5391fa696e950c274",
+  "motor/geosig33_registrar_puntajes.py": "4e7cdec1aab82b4e332fd9fb0f39d7819e1708277b3740a8cfb3edccc22fbc0f",
+  "motor/geosig34b.py": "9de1b06276bfd7004796eab1ac8d09b3f2ac68108a8da682c87a0474a7c22681",
+  "motor/geosig35.py": "1523e3bfdd408dd1e85e74bcc713dbc379b64eb71406879b7d156973a4995549",
+  "motor/geosig37.py": "a279c054d210bb48d938a9a7bf8418bdc6234331dd01de1bc70c36709c10364e",
+  "motor/geosig37_audit_engine.py": "33081062af062667751ee77886a7c72d705faea2ce5f36ba58a72649aec8ffd8",
+  "ranking_escalas.py": "af502c6bef636a4f67523099e9990728e66b59fa77e0cacd8c0ac98643cd90f4",
+  "requirements.txt": "d8c27d3cb8f8fb3b45ce78b166b984889c9916d20e1594d6a5e60663434f723f"
+}

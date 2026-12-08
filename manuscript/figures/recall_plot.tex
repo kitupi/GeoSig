@@ -1,0 +1,23 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+width=.86\textwidth,height=6.2cm,
+ymin=85,ymax=100,
+ylabel={Recall@35 (\%)},
+xlabel={Observed contour fraction},
+symbolic x coords={20,35,55},xtick=data,
+xticklabels={20\%,35\%,55\%},
+legend style={at={(.5,1.025)},anchor=south,legend columns=3,font=\footnotesize,draw=none},
+ymajorgrids,grid style={gray!20},
+line width=1pt,mark size=2.6pt
+]
+\addplot+[mark=square*,thick] coordinates {(20,89.762) (35,91.190) (55,94.286)};
+\addplot+[mark=triangle*,thick,dashed] coordinates {(20,95.238) (35,97.381) (55,99.048)};
+\addplot+[mark=*,thick,densely dotted] coordinates {(20,95.952) (35,98.571) (55,99.048)};
+\legend{Scale 0.5,Scale 1,Scale 2}
+\end{axis}
+\end{tikzpicture}
+\caption{Selective GeoSig Recall@35 on corrected MPEG-7 silhouettes, conditioned on observed fraction and the scale applied to the isolated query. Each plotted point summarizes 420 correlated query-image conditions. The plot is \emph{not} a whole-shape MPEG-7 bull's-eye score.}
+\label{fig:recall}
+\end{figure}

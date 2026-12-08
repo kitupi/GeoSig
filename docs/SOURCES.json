@@ -1,0 +1,16 @@
+{
+  "development_commit": "b19f4dad9aa8165897d52f4f843d97b16bd96e50",
+  "recovered_archives": {
+    "GeoSig42_sensibilidad_de_escala.zip": "8708367920a732df02ba5bc891f8f8d7448728ae5020945a2ee0d52f7b078437",
+    "GeoSig40B_codigo.zip": "6a620a9e31c4cef4ab0d50f7bc3d549437402d55173865fb17107a22433428fc",
+    "GeoSig42_completo.zip": "6c454081cb8b41537f49dac6990e4ee6d889f3ed8e4b2e5c943f7331e69541f9",
+    "GeoSig Project/GeoSig40B_clasificacion.zip": "e95020c3eee3f38a83c4697e91afcc27909f01a18d45355398aa285edeb6cae7",
+    "GeoSig Project/resultados_leaves_escalas.zip": "6615e9286124eaa04facb301646ee44f813a3784146eaa4066216ee84a881c8c",
+    "GeoSig Project/resultados_leaves_localizacion.zip": "9ac8cff287ba594c47288e0e030dd125420af67296db086d0ba7894f6a7c772c",
+    "GeoSig Project/GeoSig44_completo.zip": "ecad195d99253bce5b1ae1141027d94923f968616d0d408be83de4b66bc79ea0",
+    "GeoSig Project/GeoSig44_codigo.zip": "dbffdf15ea24083b1626a16043245a4891576b1b966a173c8388eedfcdaae8e5",
+    "GeoSig Project/resultados_leaves_ranking_completo.zip": "be6d96a8b66376aed5a72975d05311611da4ff66df0cafdc1c97234314c9a6cd",
+    "GeoSig Project/resultados_leaves_piloto.zip": "758bcef331902cc327ce1d180b040ae6e0e52373dbf59f51119f6ecdfe7fb3be"
+  },
+  "packaging_note": "Results restored from author-uploaded archives; frozen source bytes checked. Analysis figures regenerated from saved results on 2026-12-08; no matching."
+}

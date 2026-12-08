@@ -1,0 +1,6 @@
+\begin{figure}[t]
+\centering
+\resizebox{.98\textwidth}{!}{\input{figures/real_localization_paths}}
+\caption{Correct localization and ambiguity on real silhouettes [GeoSig44]. Gray shows the extracted full contour, solid blue the original query support, and dashed orange the complete predicted support. Both queries use 35\% of the contour at scale 1. Left: \texttt{Bone-18.gif}, with $d_{95}=0.08\%$, below the exploratory 2\% cutoff. Right: \texttt{device0-9.gif}, with $d_{95}=40.97\%$: a similar sector is selected elsewhere on the repetitive contour despite an FFT score of approximately 0.994. Each prediction is evaluated on its own originating silhouette, unlike the distinct-gallery example in Figure~\ref{fig:real_pipeline}. These deliberately selected illustrations explain success and failure mechanisms; they do not estimate their prevalence.}
+\label{fig:real_localization}
+\end{figure}

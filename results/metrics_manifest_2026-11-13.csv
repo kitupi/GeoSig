@@ -1,0 +1,13 @@
+analysis,metric,value,numerator,denominator,unit,source,scope
+GeoSig40B,selective_recall_at_35,95.60846561,3614,3780,percent,GeoSig40B_clasificacion.zip,disjoint gallery/query exemplars; 70 classes
+GeoSig40B,fft_recall_at_35,92.75132275,3506,3780,percent,GeoSig40B_clasificacion.zip,FFT only
+GeoSig40B,global_procrustes_recall_at_35,95.44973545,3608,3780,percent,GeoSig40B_clasificacion.zip,global verification
+GeoSig40B,selective_top1,54.94708995,2077,3780,percent,GeoSig40B_clasificacion.zip,secondary metric
+GeoSig40B,original_fft_mean_time,776.36256,,,milliseconds_per_query,GeoSig40B_clasificacion.zip,paired benchmark
+GeoSig40B,grouped_fft_mean_time,640.90233,,,milliseconds_per_query,GeoSig40B_clasificacion.zip,paired benchmark
+GeoSig41,oracle_localization_p95_2pct,90.156126,3407,3779,percent,GeoSig41_resultados.zip,3407/3779 same-image oracle; exploratory threshold
+GeoSig41,oracle_localization_strict_2pct,89.600423,3386,3779,percent,GeoSig41_resultados.zip,3386/3779 same-image oracle; exploratory threshold
+GeoSig41,oracle_top2_p95_2pct,94.284202,3563,3779,percent,GeoSig41_resultados.zip,3563/3779 retrospective best of 2
+GeoSig41,localization_gap_auc_20pct,0.787234,,,AUC,GeoSig41_resultados.zip,evaluation 629 query conditions
+GeoSig41,localization_gap_auc_35pct,0.863592,,,AUC,GeoSig41_resultados.zip,evaluation 630 query conditions
+GeoSig41,localization_gap_auc_55pct,0.934340,,,AUC,GeoSig41_resultados.zip,evaluation 630 query conditions

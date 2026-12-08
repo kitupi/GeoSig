@@ -1,0 +1,18 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=0.75cm,
+  box/.style={draw=black!55,rounded corners=2pt,align=center,minimum height=0.8cm,text width=11.7cm,fill=black!3,font=\small},
+  arrow/.style={-{Latex[length=2mm]},thick,draw=black!65}
+]
+\node[box] (q) {Open query contour $Q$ (unknown location and relative scale)};
+\node[box,below=of q] (t) {Resampling and normalized complex tangent signal $z(s)$};
+\node[box,below=of t] (f) {Multiscale FFT correlation against complete reference contours\\both traversal directions; circular shifts};
+\node[box,below=of f] (r) {Class-level FFT ranking and top-two score gap $\Delta C$};
+\node[box,below=of r] (g) {Selective similarity-based Procrustes verification when $\Delta C \leq \tau$};
+\node[box,below=of g] (o) {Ranked class shortlist + candidate location, scale, and traversal direction};
+\foreach \a/\b in {q/t,t/f,f/r,r/g,g/o} {\draw[arrow] (\a.south)--(\b.north);}
+\end{tikzpicture}
+\caption{GeoSig's retrieval and correspondence pipeline. The Procrustes stage is conditional. The outputs are candidate hypotheses, not a guarantee of the true location or a trained probabilistic confidence.}
+\label{fig:pipeline}
+\end{figure}

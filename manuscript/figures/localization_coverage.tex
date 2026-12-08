@@ -1,0 +1,23 @@
+% Data source: GeoSig44_completo/cobertura_confianza.csv, acierto_p95_2pct.
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+width=.91\textwidth,height=6.9cm,
+xmin=14,xmax=103,ymin=88,ymax=101,
+xtick={20,40,60,80,100},ytick={90,92,94,96,98,100},
+xlabel={Accepted hypotheses in evaluation (\%)},
+ylabel={Correct among accepted (\%)},
+legend style={at={(.5,1.035)},anchor=south,legend columns=3,font=\footnotesize,draw=none},
+ymajorgrids,grid style={gray!20},
+line width=1pt,mark size=2.3pt
+]
+\addplot+[mark=square*,thick] coordinates {(20.9857,99.2424) (41.1765,98.0695) (63.7520,95.2618) (78.6963,94.5455) (100.0000,90.1431)};
+\addplot+[mark=triangle*,thick,dashed] coordinates {(17.9365,100.0000) (39.8413,98.8048) (60.9524,97.9167) (78.7302,97.3790) (100.0000,91.9048)};
+\addplot+[mark=*,thick,densely dotted] coordinates {(21.7460,100.0000) (40.9524,100.0000) (61.7460,99.2288) (77.6190,98.9775) (100.0000,90.3175)};
+\legend{20\% contour,35\% contour,55\% contour}
+\end{axis}
+\end{tikzpicture}
+\caption{Localization correctness versus realized coverage in the same-silhouette audit. Thresholds on the correlation margin were set on 210 calibration silhouettes and evaluated on a disjoint set of 210 silhouettes. Each point is one threshold for a target calibration coverage of 20, 40, 60, 80, or 100\%. Correctness uses the exploratory \(d_{95}\leq0.02\) criterion with fixed complete ground truth and complete predicted support.}
+\label{fig:localization_coverage}
+\end{figure}

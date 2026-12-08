@@ -1,0 +1,21 @@
+{
+  "experiment": "GeoSig44",
+  "date": "2026-11-16",
+  "valid": 3779,
+  "total": 3780,
+  "p95_accepted": 3410,
+  "chamfer_accepted": 3441,
+  "strict_accepted": 3386,
+  "best_two_oracle": 3566,
+  "gains_vs_43": 1520,
+  "losses_vs_43": 0,
+  "sources_sha256": {
+    "comparacion_GeoSig43_44.csv": "d426d534ad2788c2e0e8bbfb8e4a4368f4896ac0ac2c51379a7145dbc4812ac1",
+    "intervalos_agrupados.csv": "46bdcab014a378a1a9d2161f332d4c91c413627fc864ec69ca8924d8f37ee69f",
+    "resumen_por_condicion.csv": "d0ace38044ce2d5196a9b5f93eebcaa068c09eb5ae0854602cf6622fde8c4419",
+    "auc_confianza.csv": "0d94296c90ce9d5190e737bf798e3b0140f69122c66c5736db050d72436bf0a2",
+    "cobertura_confianza.csv": "424e5c982473335aaa264c616063d8bc25ba26c72c12f1ea84786f5f629722eb",
+    "resumen_device_vs_resto.csv": "201bb3ec6322a47708f37987b5dfaba856e2c880049fb76aa22a65532aefdb3d",
+    "localizacion_GeoSig44.csv": "6dd8d5391bfa9f4960885e30552c5b9e8ef48bbfe480ef98c56da83ac3a32953"
+  }
+}

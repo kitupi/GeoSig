@@ -1,0 +1,19 @@
+\begin{figure}[t]\centering
+\begin{minipage}{.49\linewidth}\centering
+\begin{tikzpicture}
+\begin{axis}[width=\linewidth,height=5.7cm,xmin=.4,xmax=2.1,ymin=60,ymax=101,xtick={.5,1,2},ytick={60,70,80,90,100},xlabel={Applied scale $a$},ylabel={Recall@7 (\%)},title={(a) Class shortlisting},tick label style={font=\footnotesize},label style={font=\small},title style={font=\small},ymajorgrids,legend style={font=\scriptsize,at={(.98,.03)},anchor=south east}]
+\addplot+[color=blue!65!black,mark=square*,thick] coordinates {(0.5,74.644809) (1.0,77.923497) (2.0,91.147541)};
+\addplot+[color=orange!85!black,mark=triangle*,thick] coordinates {(0.5,80.109290) (1.0,93.989071) (2.0,98.360656)};
+\addplot+[color=teal!80!black,mark=*,thick] coordinates {(0.5,89.617486) (1.0,95.846995) (2.0,98.907104)};
+\legend{20\%,35\%,55\%}
+\end{axis}\end{tikzpicture}\end{minipage}
+\begin{minipage}{.49\linewidth}\centering
+\begin{tikzpicture}
+\begin{axis}[width=\linewidth,height=5.7cm,xmin=.4,xmax=2.1,ymin=60,ymax=101,xtick={.5,1,2},ytick={60,70,80,90,100},xlabel={Applied scale $a$},ylabel={Spatial acceptance (\%)},title={(b) Same-origin localization},tick label style={font=\footnotesize},label style={font=\small},title style={font=\small},ymajorgrids,legend style={font=\scriptsize,at={(.98,.03)},anchor=south east}]
+\addplot+[color=blue!65!black,mark=square*,thick] coordinates {(0.5,65.792350) (1.0,75.956284) (2.0,97.377049)};
+\addplot+[color=orange!85!black,mark=triangle*,thick] coordinates {(0.5,74.098361) (1.0,95.081967) (2.0,98.688525)};
+\addplot+[color=teal!80!black,mark=*,thick] coordinates {(0.5,88.306011) (1.0,95.956284) (2.0,99.562842)};
+\legend{20\%,35\%,55\%}
+\end{axis}\end{tikzpicture}\end{minipage}
+\caption{Scale dependence with the frozen matcher on SwedishLeaves. Each point uses 915 leaves. Panel (a) uses distinct gallery exemplars, whereas panel (b) supplies the originating leaf as the sole reference. Repeated points from one leaf are correlated. Lines connect the tested factors and do not establish performance at untested scales.}\label{fig:leaves_scale_geometry}
+\end{figure}

@@ -1,0 +1,17 @@
+{
+  "leaves_class_scores_sha256": "bc83c77dfbca770c51aaf8eb5faa7c8dccd621726394a6a4732b2d79cf541b76",
+  "leaves_ranking_sha256": "f5fc15b76cd117c6d3f7900d56b7c6b6a1c50cca0541d36efbea5ddec51bd98f",
+  "limitations": [
+    "Conditional on fixed gallery, classes, queries and frozen threshold; not new gallery splits.",
+    "Exploratory pointwise percentile intervals; not simultaneous and not an equivalence test.",
+    "MPEG7 saved comparison has no absolute finite-class counts; diferencias_finitud is between implementations.",
+    "Finite classes do not imply every reference was eligible. No matching rerun.",
+    "Source-image clustering does not resolve possible near-duplicate shapes across different images."
+  ],
+  "mpeg_original_csv_sha256": "6eb9d8f0e789f1afff32cc887f07bf5ae0e23e4da95a9d307ce4b091d2039812",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "replicates": 10000,
+  "seed": 20261128,
+  "version": "1.0"
+}

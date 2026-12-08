@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "source_commit": "211d050c982f7ab2860d30e3a0f88a8787a0f4a1",
+  "matcher_executed": false,
+  "ranking_rows": 16470,
+  "localization_rows": 8235,
+  "invalid_localizations": 0,
+  "missing_class_score_conditions": 122,
+  "joint_scale_location_failures": 987,
+  "source_sha256": {
+    "experiments/GeoSig-SwedishLeaves-escalas-1.2.0/resultados_leaves_escalas/ranking.csv": "f5fc15b76cd117c6d3f7900d56b7c6b6a1c50cca0541d36efbea5ddec51bd98f",
+    "experiments/GeoSig-SwedishLeaves-escalas-1.2.0/resultados_leaves_escalas/resumen.csv": "99c8d457fbb8af82115cbb9ab53a0f3c426fde21ee9495d7db58e4e3c1c37dc5",
+    "experiments/GeoSig-SwedishLeaves-escalas-1.2.0/resultados_leaves_escalas/reproduccion_escala1.json": "88eca9276e4fc24e7544cd39b83154a662a328a9afe1f529436368ebea897e83",
+    "experiments/GeoSig-SwedishLeaves-localizacion-1.3.0/resultados_leaves_localizacion/localizacion.csv": "d26b4fd6c814adc1cabb98d5fb5ff6a6890fadf0ad983b3dc9329759cf2a2ff7",
+    "experiments/GeoSig-SwedishLeaves-localizacion-1.3.0/resultados_leaves_localizacion/resumen.csv": "3e6e07cdffe17f96bf5e38e0e8f2a0ff2fd62e8d09439a458a51f66c581a9e81",
+    "experiments/GeoSig-SwedishLeaves-localizacion-1.3.0/resultados_leaves_localizacion/geometria.npz": "cb773a35c23b9b541c34a645413013de2ab40dead0a8b4a550ac2fac5262cf56"
+  }
+}
