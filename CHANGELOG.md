@@ -1,5 +1,11 @@
 # Package change log
 
+## Post-archive citation metadata — 2026-12-09
+
+- Recorded version DOI 10.5281/zenodo.25025183 and concept DOI 10.5281/zenodo.25025182 in citation/navigation documentation.
+- Updated CITATION.cff, README.md, docs/ZENODO.md and the root checksum manifest.
+- Published tag v1.0.0 and its Zenodo archive remain unchanged. No scientific code, result, or figure changed; no experiment executed.
+
 ## English documentation update — 2026-12-09 (before publication)
 
 - Added English reader editions for eight experiment directories and the classification archive, plus a documentation index and output-field glossary.

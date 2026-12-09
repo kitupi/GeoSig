@@ -1,18 +1,11 @@
-# First release and DOI — 2026-12-09
+# Archived release — 9 December 2026
 
-Repository: https://github.com/kitupi/GeoSig
-Tag: `v1.0.0`; metadata version: `1.0.0`.
+Version 1.0.0 is published on Zenodo, from GitHub tag v1.0.0 at commit 1f1304dc0a4e9e61a4b146a3aa70850e7ae420f4.
 
-The account owner confirmed the GitHub integration is ON. CITATION.cff supplies title, sole author, affiliation, abstract, version, date, keywords and MIT license. No .zenodo.json is needed; no DOI or ORCID is invented.
+- Version DOI: https://doi.org/10.5281/zenodo.25025183
+- Concept DOI (all versions): https://doi.org/10.5281/zenodo.25025182
+- GitHub release: https://github.com/kitupi/GeoSig/releases/tag/v1.0.0
 
-1. Commit and push the release metadata and refreshed SHA256SUMS.json.
-2. Create a GitHub release from that commit on main with new tag v1.0.0. Title: GeoSig v1.0.0 — Reproducibility package. Copy docs/RELEASE_NOTES_1.0.0.md into its description. This is the stable package release, not a prerelease. No additional ZIP attachment is required for GitHub source archiving.
-3. Publish the release and wait for Zenodo ingestion. Check the recorded title, creator, affiliation, version and license, and verify the archived tag.
-4. Copy the version-specific DOI for the manuscript and citation metadata. Distinguish it from the concept DOI that groups versions. Do not move or overwrite the published tag; later changes belong in a new commit/version.
-5. A DOI added to CITATION.cff afterward changes its hash; update SHA256SUMS.json in the same later commit. It is normal that the frozen first archive cannot contain its as-yet-unassigned DOI.
+Use the version DOI when citing the code and saved results supporting the manuscript. The account owner's published-record screenshots confirm the title, sole author, version, archive commit and DOI.
 
-Official guidance consulted:
-- https://help.zenodo.org/docs/vcs/describe-software/citation-file/
-- https://help.zenodo.org/docs/vcs/archive-software/vcs-upload/
-
-Release publication and DOI issuance are not asserted by the preparation of these files.
+The DOI was added to CITATION.cff and README.md after archival. This documentation commit does not modify the published tag or Zenodo archive and does not require another release. The frozen first archive naturally predates its assigned DOI. The root checksum manifest is refreshed for the current working tree.
