@@ -1,12 +1,11 @@
-# Preparar v1.0.0 desde Windows — 2026-12-09
+# Preparing the public release from Windows
 
-Destino: C:\Users\Jose\Documents\ComputerVision\GeoSig (repositorio público kitupi/GeoSig).
-Esta actualización NO corresponde a aGeoSig-work.
+The historical filename is retained; the current instructions are in English. Use the local clone of kitupi/GeoSig, not the separate GeoSig-Paper manuscript repository. The original author uses the GeoSig directory inside ComputerVision.
 
-1. Copiar el contenido del ZIP de actualización a GeoSig, respetando carpetas y reemplazando los archivos incluidos.
-2. En PowerShell, desde GeoSig, comprobar `git remote get-url origin`: debe identificar kitupi/GeoSig.
-3. Ejecutar `py -3.12 scripts/verify_package.py`: solo verifica huellas, sin instalar paquetes ni ejecutar GeoSig.
-4. Añadir CITATION.cff, README.md, CHANGELOG.md, SHA256SUMS.json y los tres documentos actualizados/nuevos de docs; revisar `git diff --cached --stat`, hacer commit y push.
-5. Crear la release siguiendo docs/ZENODO.md. Su descripción está lista en docs/RELEASE_NOTES_1.0.0.md.
+1. Extract the metadata/documentation update into the public clone, preserving paths and replacing included files. Do not delete .git.
+2. Run `git remote get-url origin` and verify kitupi/GeoSig.
+3. Optional integrity check: `py -3.12 scripts/verify_package.py`. It uses the standard library, installs nothing and does not run GeoSig. Verify before regenerating outputs. Local text line-ending conversion may change byte hashes; the manifest describes packaged file bytes.
+4. Stage the documentation and SHA256SUMS.json, review `git --no-pager diff --cached --stat`, commit and push to main.
+5. Create the release following docs/ZENODO.md; copy docs/RELEASE_NOTES_1.0.0.md as its description.
 
-Si la fecha real de publicación cambia, actualizar date-released y las huellas antes de publicar. No generar ni inventar un DOI manualmente.
+The release tag must point to the commit containing the English documentation. If a tag already exists, inspect its target before publishing rather than assuming it follows main. Do not move a published tag. If the publication date changes, update date-released in CITATION.cff and refresh its hash before publication. Never invent a DOI.

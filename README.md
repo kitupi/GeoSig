@@ -6,6 +6,10 @@ GeoSig ranks candidate classes from an isolated open contour and produces geomet
 
 **Version 1.0.0** is the first reproducibility-package release, prepared on 9 December 2026 from the frozen release candidate. It does not introduce algorithm changes or new experimental results and does not imply journal acceptance. The original GeoSig code and associated documentation are licensed under MIT (see LICENSE and RIGHTS.md). The GitHub–Zenodo integration is enabled; archiving and DOI assignment follow publication of the GitHub release.
 
+## Documentation language
+
+Start with the [English documentation guide](docs/ENGLISH_DOCUMENTATION.md). English reader editions cover every archived experiment, and the [output glossary](docs/OUTPUT_GLOSSARY.md) explains historical field names. Original Spanish development records are retained for traceability; frozen code and data interfaces are unchanged.
+
 ## Start with saved results
 
 No silhouette dataset is needed to inspect the CSV results or rebuild the Swedish Leaves tables and figures. No matcher is executed by these commands:

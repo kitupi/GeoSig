@@ -1,23 +1,27 @@
-# Figuras reales del punto 2 — versión 1.0, 2026-11-16
+# Real-contour figure provenance — version 1.0, 16 November 2026
 
-Se muestran contornos extraídos de siluetas reales. El color de fondo del gráfico es una decisión editorial, no una inversión de máscaras: extracción sobre blanco >127; rat-09.gif se invierte solo por SHA-256 exacto verificado. El ZIP original permanece intacto.
+English reader edition of the historical record preserved byte-for-byte as [README.es.md](README.es.md). Statements about figure generation describe that historical work; no matcher was rerun for this documentation update.
 
-## Procedencia y selección
+The figures show real silhouette contours. Plot background color is an editorial choice, not a segmentation-polarity change. MPEG-7 extraction uses white pixels above 127, with inversion only for the verified original rat-09 hash. Dataset bytes remain unchanged.
 
-- Consulta ilustrativa: Bone-18.gif, fracción 0,35, factor 1; galería disjunta de 980 imágenes. Se reconstruye únicamente esta consulta con el motor agrupado corregido. La clase Bone queda primera y el ejemplar de galería elegido es Bone-10.gif.
-- Se verifica coincidencia con el registro de clasificación en puesto de clase, activación del selector y brecha FFT (tolerancia absoluta 1e-12). La lista completa se reconstruye ahora porque el archivo histórico no guardó sus 70 nombres; no se afirma identidad histórica de cada posición.
-- `shortlist_Bone18.csv`: las 70 clases ordenadas y las 35 retenidas; celdas numeradas de la figura representan puestos, no identificadores de clase.
-- Localización: Bone-18.gif y device0-9.gif, fracción 0,35 y factor 1. Se usan los lags, sentido y longitud completa archivados por GeoSig44, sin repetir la búsqueda. La verdad se coteja con el NPZ y se recalcula p95 para confirmar ambos ejemplos.
-- Selección deliberada para explicar un acierto y una ambigüedad, no muestra representativa ni nueva estimación de desempeño. La localización usa la silueta de origen; no se presenta como correspondencia entre ejemplares distintos.
-- Paneles normalizados por separado para legibilidad. Se suprimen únicamente vértices colineales al exportar y se redondean coordenadas normalizadas a cinco decimales. Las métricas se calculan antes de ese redondeo.
-- `provenance.json`: filas históricas, parámetros del caso y huellas de datos y módulos del motor.
+## Provenance and selection
 
-## Reproducción
+- Retrieval example: Bone-18.gif, fraction 0.35, applied factor 1, with the disjoint 980-image gallery. Historically, this single query was reconstructed using the corrected grouped matcher. Bone ranked first and Bone-10.gif was the leading gallery exemplar.
+- Class rank, gate activation and FFT gap matched the saved classification row (gap absolute tolerance 1e-12). The full class list was reconstructed because the original archive did not preserve all 70 names. Historical identity of every ranked position is not claimed.
+- `shortlist_Bone18.csv` contains the 70 ranked classes and 35 retained ones. Numbered figure cells are ranks, not class identifiers.
+- Localization examples: Bone-18.gif and device0-9.gif, fraction 0.35, factor 1. They use archived GeoSig44 lags, traversal directions and complete lengths without repeating search. Truth was checked against the NPZ and p95 recalculated to verify the two examples.
+- The deliberate choice of a success and an ambiguity is illustrative, not a representative sample or new performance estimate. Localization uses the source silhouette, not a different exemplar.
+- Panels are normalized independently for readability. Export removes only collinear vertices and rounds normalized coordinates to five decimal places. Metrics precede rounding.
+- `provenance.json` records historical rows, settings, data and engine hashes.
 
-Dependencias: Python, NumPy, SciPy, OpenCV, Pillow y Matplotlib. Usar la carpeta `motor_corregido` de GeoSig42 (motor GeoSig40B), el ZIP original MPEG-7, el ZIP de clasificación y los resultados completos de GeoSig44 extraídos. Sus huellas están en provenance.json. Desde la raíz del repositorio, adaptar las rutas:
+## Optional historical replay
+
+The vector TikZ files are already included and compile without Python or the source dataset. `scripts/build_real_examples.py` is optional and DOES execute a matcher query, unlike the saved-results-only scripts listed in the root README.
+
+Dependencies: Python, NumPy, SciPy, OpenCV, Pillow and Matplotlib. Supply the corrected GeoSig40B engine copied into GeoSig42, original MPEG-7 ZIP, classification ZIP and extracted complete GeoSig44 outputs. Their hashes are in provenance.json. From the repository root:
 
 ```bash
-python scripts/build_real_examples.py --data /ruta/mpeg7.zip --motor /ruta/GeoSig42_sensibilidad_de_escala/motor_corregido --classification /ruta/GeoSig40B_clasificacion.zip --localization /ruta/GeoSig44_completo --root .
+python scripts/build_real_examples.py --data /path/mpeg7.zip --motor /path/GeoSig42_codigo/motor_corregido --classification /path/GeoSig40B_clasificacion.zip --localization /path/GeoSig44_completo --root .
 ```
 
-Se generan los dos archivos `*_paths.tex`, previsualizaciones PNG, CSV y JSON. Los archivos TeX vectoriales están versionados y compilan sin volver a ejecutar Python ni disponer del dataset. Los paquetes de datos/motor aún no están depositados en este repositorio; el script no los descarga ni los modifica.
+The script writes two `*_paths.tex` files, PNG previews, CSV and JSON. It does not download or modify source archives. The historical note about packages not yet being deposited describes its original date: engines and archived results are now included in the release; original dataset images remain external. See docs/ARTIFACT_MAP.md for current locations. Rebuilding can change output hashes; verify the release first and use a disposable working copy.

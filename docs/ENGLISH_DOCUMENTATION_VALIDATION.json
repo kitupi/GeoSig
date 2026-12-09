@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "baseline": "kitupi/GeoSig main ada357c2714df30cc260f95661e4a338a7a53b58",
+  "changed_or_added_documentation": [
+    "CHANGELOG.md",
+    "README.md",
+    "archives/mpeg7/classification/README.md",
+    "docs/ENGLISH_DOCUMENTATION.md",
+    "docs/OUTPUT_GLOSSARY.md",
+    "docs/RELEASE_NOTES_1.0.0.md",
+    "docs/SUBIR_DESDE_WINDOWS.md",
+    "experiments/GeoSig-SwedishLeaves-escalas-1.2.0/README.md",
+    "experiments/GeoSig-SwedishLeaves-localizacion-1.3.0/README.md",
+    "experiments/GeoSig-SwedishLeaves-piloto-1.0.0/README.md",
+    "experiments/GeoSig-SwedishLeaves-ranking-1.1.0/README.md",
+    "experiments/mpeg7/GeoSig40B_codigo/README.md",
+    "experiments/mpeg7/GeoSig40B_codigo/historico_37D_intacto/README.md",
+    "experiments/mpeg7/GeoSig42_codigo/README.md",
+    "experiments/mpeg7/GeoSig44_codigo/README.md",
+    "results/figure_examples/README.es.md",
+    "results/figure_examples/README.md"
+  ],
+  "unchanged_baseline_files": 252,
+  "all_non_markdown_baseline_files_unchanged_before_manifest_refresh": true,
+  "historical_figure_readme_preserved_as": "results/figure_examples/README.es.md",
+  "broken_relative_document_links": [],
+  "experiments_executed": false,
+  "validation_scope": "Byte comparisons and local Markdown links; not numerical reproduction or new scientific validation."
+}

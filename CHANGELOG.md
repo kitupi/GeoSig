@@ -1,5 +1,13 @@
 # Package change log
 
+## English documentation update — 2026-12-09 (before publication)
+
+- Added English reader editions for eight experiment directories and the classification archive, plus a documentation index and output-field glossary.
+- Replaced the figure-provenance landing page with English; preserved its original bytes as README.es.md. Translated the Windows upload guide.
+- Updated root navigation and release notes, and regenerated the package checksum manifest.
+- Original experiment records, source files, runners, saved results and figures remain unchanged. No matcher or experiment was executed.
+- See docs/ENGLISH_DOCUMENTATION_VALIDATION.json for static integrity and link checks. Package version remains 1.0.0 because this update precedes publication.
+
 ## 1.0.0 — 2026-12-09
 
 - Prepared the first reproducibility release from the MIT-licensed release candidate.
