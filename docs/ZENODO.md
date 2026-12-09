@@ -1,14 +1,18 @@
-# Final release and DOI
+# First release and DOI — 2026-12-09
 
-1. MIT was selected on 8 December 2026. LICENSE, RIGHTS.md and citation metadata now record it; verify the refreshed checksums before publishing.
-2. Push this curated package to `https://github.com/kitupi/GeoSig`, keeping the development repository separate.
-3. The account owner logs in to Zenodo, authorizes GitHub and enables **kitupi/GeoSig** under the GitHub integration settings.
-4. Only after that connection is enabled, publish a GitHub release with a fixed tag (for example `v1.0.0`). The release candidate is not that final release.
-5. Check that Zenodo archived the release and issued its version DOI. Record the DOI in the manuscript's availability statement and citation metadata. Do not invent a DOI or claim archiving before it exists.
+Repository: https://github.com/kitupi/GeoSig
+Tag: `v1.0.0`; metadata version: `1.0.0`.
 
-Official instructions consulted on 7 December 2026:
+The account owner confirmed the GitHub integration is ON. CITATION.cff supplies title, sole author, affiliation, abstract, version, date, keywords and MIT license. No .zenodo.json is needed; no DOI or ORCID is invented.
 
-- https://help.zenodo.org/docs/github/archive-software/github-upload/
-- https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content
+1. Commit and push the release metadata and refreshed SHA256SUMS.json.
+2. Create a GitHub release from that commit on main with new tag v1.0.0. Title: GeoSig v1.0.0 — Reproducibility package. Copy docs/RELEASE_NOTES_1.0.0.md into its description. This is the stable package release, not a prerelease. No additional ZIP attachment is required for GitHub source archiving.
+3. Publish the release and wait for Zenodo ingestion. Check the recorded title, creator, affiliation, version and license, and verify the archived tag.
+4. Copy the version-specific DOI for the manuscript and citation metadata. Distinguish it from the concept DOI that groups versions. Do not move or overwrite the published tag; later changes belong in a new commit/version.
+5. A DOI added to CITATION.cff afterward changes its hash; update SHA256SUMS.json in the same later commit. It is normal that the frozen first archive cannot contain its as-yet-unassigned DOI.
 
-Zenodo authorization belongs to the account owner; no password or access token needs to be pasted into chat.
+Official guidance consulted:
+- https://help.zenodo.org/docs/vcs/describe-software/citation-file/
+- https://help.zenodo.org/docs/vcs/archive-software/vcs-upload/
+
+Release publication and DOI issuance are not asserted by the preparation of these files.

@@ -1,5 +1,14 @@
 # Package change log
 
+## 1.0.0 — 2026-12-09
+
+- Prepared the first reproducibility release from the MIT-licensed release candidate.
+- Updated CITATION.cff with version, date, abstract and keywords; refreshed release instructions and checksum manifest.
+- GitHub–Zenodo linking confirmed by the account owner. No DOI is claimed until archival succeeds.
+- Compared all 256 existing repository files against GitHub blob hashes: identical before metadata edits.
+- No engine, runner, saved result or figure modified; no experiment or matcher executed.
+- The following entries are historical and retain their original release-candidate status statements.
+
 ## MIT licensing update — 2026-12-08
 
 - Author selected MIT for original GeoSig code and associated documentation. Added LICENSE; updated RIGHTS.md, README.md, CITATION.cff, release instructions and validation metadata.

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this software and its associated paper when available. DOI pending."
+message: "If you use this software or its archived results, please cite this release."
 type: software
 title: "GeoSig: reproducibility package for partial silhouette contour matching"
 authors:
@@ -8,10 +8,15 @@ authors:
     affiliation: "Independent Researcher, Argentina"
 repository-code: "https://github.com/kitupi/GeoSig"
 url: "https://github.com/kitupi/GeoSig"
-version: "1.0.0-rc1"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
 keywords:
   - partial shape matching
   - class shortlisting
   - silhouette contours
+  - geometric localization
+  - Fourier correlation
   - reproducibility
-license: MIT
+abstract: >-
+  GeoSig generates class shortlists and geometric hypotheses from isolated open silhouette contours. This reproducibility package contains frozen historical source code, saved per-query results, dataset manifests, and analysis scripts for MPEG-7 CE-Shape-1 and SwedishLeaves. Class retrieval uses image-disjoint galleries and queries; separate localization audits use the originating silhouette as the sole reference. Original silhouette image archives and third-party papers are not included. The MIT License covers original GeoSig code and associated documentation; source datasets retain their own terms. Version 1.0.0 formalizes the archived package without changing matching code or numerical results.
